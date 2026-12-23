@@ -1,0 +1,26 @@
+{
+  "name": "Uống nước mỗi ngày",
+  "short_name": "Uống nước",
+  "description": "Tiện ích theo dõi uống nước mỗi ngày (mục tiêu 3 lít, mỗi lần +200 ml) với hiệu ứng sóng nước mượt mà.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0284c7",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
