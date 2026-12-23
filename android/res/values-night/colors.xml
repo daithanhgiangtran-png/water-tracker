@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg_top">#08101F</color>
+    <color name="app_bg_bottom">#0C1A30</color>
+    <color name="app_fg">#F8FAFC</color>
+    <color name="app_muted">#94A3B8</color>
+    <color name="widget_bg">#EB0F172A</color>
+    <color name="widget_stroke">#3838BDF8</color>
+    <color name="widget_fg">#F8FAFC</color>
+    <color name="widget_muted">#CBD5E1</color>
+    <color name="widget_track">#2EFFFFFF</color>
+    <color name="widget_undo_bg">#1FFFFFFF</color>
+    <color name="status_bar">#08101F</color>
+</resources>

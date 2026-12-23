@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uống nước</string>
+    <string name="widget_name">Uống nước (+200 ml)</string>
+    <string name="widget_description">Bấm +200 ml ngay trên màn hình chính để theo dõi mục tiêu 3 lít nước mỗi ngày.</string>
+</resources>
